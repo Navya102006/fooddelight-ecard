@@ -1,0 +1,18 @@
+.navbar {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 40px;
+  background:#fff;
+  box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+.navbar ul {
+  list-style:none;
+  display:flex;
+  gap:20px;
+}
+.navbar a {
+  font-weight:bold;
+  color:#333;
+}
+.logo {font-weight:bold; font-size:18px; color:orange;}

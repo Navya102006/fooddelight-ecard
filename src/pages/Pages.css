@@ -1,0 +1,189 @@
+/* General Page Layout */
+.page
+{
+  padding:40px 20px;
+  max-width:1100px;
+  margin:0 auto;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+.page h1
+{
+  font-size:2rem;
+  margin-bottom:20px;
+  text-align:center;
+  color:#333;
+}
+
+.page p
+{
+  font-size:1rem;
+  line-height:1.6;
+  color:#555;
+  text-align:center;
+}
+
+/* ===== MENU PAGE ===== */
+
+/* Category buttons */
+.menu-categories
+{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  margin-bottom:25px;
+  flex-wrap:wrap;
+}
+
+.menu-categories button
+{
+  padding:10px 18px;
+  border:none;
+  border-radius:6px;
+  background:#ff914d;
+  color:#fff;
+  font-size:1rem;
+  cursor:pointer;
+  transition:background 0.3s;
+}
+
+.menu-categories button:hover
+{
+  background:#ff6f00;
+}
+
+.menu-categories .active
+{
+  background:#d35400;
+}
+
+/* Menu items grid */
+.menu-items
+{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.menu-card
+{
+  background:#fff;
+  border-radius:8px;
+  overflow:hidden;
+  box-shadow:0 4px 6px rgba(0,0,0,0.1);
+  transition:transform 0.2s ease-in-out;
+}
+
+.menu-card:hover
+{
+  transform:translateY(-5px);
+}
+
+.menu-card img
+{
+  width:100%;
+  height:160px;
+  object-fit:cover;
+}
+
+.menu-card-content
+{
+  padding:15px;
+  text-align:center;
+}
+
+.menu-card-content h3
+{
+  font-size:1.2rem;
+  margin-bottom:8px;
+  color:#333;
+}
+
+.menu-card-content p
+{
+  font-size:0.95rem;
+  color:#666;
+  margin-bottom:10px;
+}
+
+.menu-card-content span
+{
+  display:block;
+  font-weight:bold;
+  color:#27ae60;
+  font-size:1rem;
+}
+
+/* ===== CONTACT PAGE ===== */
+.contact-form
+{
+  max-width:600px;
+  margin:0 auto;
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.contact-form input,
+.contact-form textarea
+{
+  padding:10px;
+  border:1px solid #ccc;
+  border-radius:5px;
+  font-size:1rem;
+}
+
+.contact-form button
+{
+  background:#ff914d;
+  color:#fff;
+  border:none;
+  padding:12px;
+  border-radius:5px;
+  font-size:1rem;
+  cursor:pointer;
+  transition:background 0.3s;
+}
+
+.contact-form button:hover
+{
+  background:#ff6f00;
+}
+
+/* ===== ABOUT PAGE ===== */
+.about-section
+{
+  max-width:800px;
+  margin:0 auto;
+  text-align:center;
+}
+
+.about-section img
+{
+  width:100%;
+  max-width:400px;
+  margin:20px auto;
+  border-radius:10px;
+  display:block;
+}
+
+/* ===== HOME PAGE ===== */
+.hero
+{
+  background:url("https://images.unsplash.com/photo-1600891964599-f61ba0e24092?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=80") no-repeat center center/cover;
+  height:400px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:12px;
+  margin-bottom:30px;
+}
+
+.hero h1
+{
+  color:#fff;
+  font-size:3rem;
+  background:rgba(0,0,0,0.5);
+  padding:20px 40px;
+  border-radius:8px;
+}
